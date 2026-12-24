@@ -20,7 +20,7 @@ On the PC, the X keeps it timing by the clock in the corner while a run is going
 
 ## The tabs
 
-The PC program has seven groups down the side, with their tabs along the top: Timer, Records (History, Fans), Umas (Umas, Skills, Skill builder, Race Umas), Cards (Cards, Decks, Upgrades), Plan (Planner, Events, Race agenda), Family (Compatibility, Trainers) and Phone. The phone has the same in five groups along the bottom.
+The PC program has seven groups down the side, with their tabs along the top: Timer, Records (History, Fans), Umas (Umas, Skills, Skill builder, Race Umas), Cards (Cards, Decks), Plan (Planner, Events, Race agenda), Family (Compatibility, Trainers) and Phone. The phone has the same in five groups along the bottom.
 
 | Tab | What it's for |
 |---|---|
@@ -30,7 +30,6 @@ The PC program has seven groups down the side, with their tabs along the top: Ti
 | Umas | Every outfit with its picture, aptitudes, growth, starting stats, skills and next banners. Mark the ones you have |
 | Cards | Every support card at any uncap. Mark yours, search, and compare side by side |
 | Decks | Finds the best deck for an Uma from the cards you have, plus one borrowed. Build your own too, with each card at its own uncap, and compare two side by side |
-| Upgrades | Which SSR deserves a selector or an uncap: how many copies it takes, and how much better your best decks get. The game's files don't say what card events give, so those aren't counted, and friend and group cards aren't compared |
 | Skills | Search every skill by name or effect, sort them by type, and see how strong each looks and which cards and Umas give it |
 | Skill builder | Pick a run or an Uma, type her skill points and stats, and see how many lengths each skill adds in the race you choose, and the best set for her points. Scan her skills fills in what the game offers her and at which hint level. On the phone it's called Builder |
 | Race Umas | Race any finished Umas you pick against each other hundreds of times, up to 18 together, at one racecourse or every distance. Or set your team against a friend's, or against another team of your own, in Team Trials and see how each race ends. Flaw Finder, on each Uma, says what holds her back. On the phone it's called Race |
