@@ -29,11 +29,11 @@ The PC program has seven groups down the side, with their tabs along the top: Ti
 | Fans | Daily and monthly fans, where the month is heading, and what more runs would earn. It can also follow your fans and your club's by itself |
 | Umas | Every outfit with its picture, aptitudes, growth, starting stats, skills and next banners. Mark the ones you have |
 | Cards | Every support card at any uncap. Mark yours, search, and compare side by side |
-| Decks | Finds the best deck for an Uma from the cards you have, plus one borrowed. Build your own too, with each card at its own uncap, and compare two side by side |
+| Decks | Finds the best deck for an Uma from the cards you have, plus one borrowed: the meta deck for the scenario you choose, or the one the simulator likes best. Build your own too, with each card at its own uncap, and compare two side by side |
 | Skills | Search every skill by name or effect, sort them by type, and see how strong each looks and which cards and Umas give it |
 | Skill builder | Pick a run or an Uma, type her skill points and stats, and see how many lengths each skill adds in the race you choose, and the best set for her points. Scan her skills fills in what the game offers her and at which hint level. On the phone it's called Builder |
-| Race Umas | Race any finished Umas you pick against each other hundreds of times, up to 18 together, at one racecourse or every distance. Or set your team against a friend's, or against another team of your own, in Team Trials and see how each race ends. Flaw Finder, on each Uma, says what holds her back. On the phone it's called Race |
-| Compatibility | Pick the Uma you want to build and see the best parents and grandparents for her, and whose Uma each parent is. Set the sparks you want, and find trainers on uma.moe who have them |
+| Race Umas | Race any finished Umas you pick against each other hundreds of times, up to 18 together, at one racecourse or every distance. Or set your team against a friend's, or against another team of your own, in Team Trials and see how each race ends. Plan a team picks your Team Trials team from the Umas you own, by tier list. Flaw Finder, on each Uma, says what holds her back. On the phone it's called Race |
+| Compatibility | Pick the Uma you want to build and see the best parents and grandparents for her, and whose Uma each parent is. Set the sparks you want, and find trainers on uma.moe who have them. Or choose aptitudes to get to S, and see which two legacies give the best chance |
 | Trainers | Your profile and your friends': the Uma they show, everyone they've trained if they share that, and their support card |
 | Race agenda | Which races to run for the most fans, for Independent Training or a career you play yourself |
 | Planner | Your carats on any day you pick, before and after your pulls, and a pull plan for the banners you want |
@@ -128,10 +128,22 @@ The date at the top can be any day: choose Pick a day.
 3. With just two ticked, Watch a race draws the usual race, her best and her worst: both Umas' speed and Stamina, the corners and hills, and where each skill came off.
 4. Every distance races them from 1,200 m to 3,200 m. Up to 18 run together. With more than 18, each races the best one instead.
 5. Team Trials sets your team against a friend's. Press Fill in for me, or click a spot to pick who runs there. Fill in races those Umas against each other in all five races and picks the team that does best, without looking at the other team. It then races that team against the one you have, and only changes yours when the new one clearly wins, at least 52% of the time. Anything closer is a tie, and it says so. The number under each Uma is her score, so you can tell copies of the same Uma apart, and each one in the list below says which race she's in. A friend has two layouts to choose from: their team, which you set to match their real one, and their optimized team, the best one their Umas make. It draws racecourses and weather by chance, and shows how often you win each of the five races, how each one ends, and how often you win overall. A race goes to the team whose Uma finishes first. The points and the other runners in the game's races aren't in it. To try changes to your own team, choose My other team, press Copy my team, and swap Umas in it. Your real team stays as it is until you press Swap the two teams. It says which of your two teams is better, or that they're tied.
+6. Plan a team is for deciding who to have on your Team Trials team, trained or not. **All my Umas** puts the best of the Umas you own in all 15 spots. **My favourites** puts the ones you choose in their best races, and can fill the rest for you. Click any spot to place someone yourself, either a finished Uma or one to train, and she stays there. Who to train lists everyone who isn't ready, with her running style, the stats to aim for and a button to her best deck. It needs the Umas you have marked in Umas. It's only a plan: it doesn't change the team you race in Team Trials.
+
+The ratings come from Game8's [Team Trials tier list](https://game8.co/games/Umamusume-Pretty-Derby/archives/536352) of 27 December 2026. They only change with a new version of the app. Umas too new for the list say New and count as A where her aptitudes suit.
 
 **Flaw Finder** is a button on each Uma with all her stats in. Pick a kind of race, and it lists her flaws with the worst first, what to fix first next run, what 100 more of each stat would add, and what each of her skills is worth. It races her against herself with one thing changed at a time. She runs alone there, so skills that depend on other Umas can't be judged, and it says which those are.
 
 It's the same simulator as the Skill builder. Each Uma runs her own race, so it doesn't show them blocking each other, or how a full field plays out.
+
+## Meta decks
+
+1. Open Decks, choose the Uma and the scenario, and press Find her deck. Distance is her best one unless you change it.
+2. Meta deck fills Game8's recommended line-up for that scenario and distance, such as 2 Speed, 2 Wit, one of any type and one Group, with the best cards you have marked in Cards. It can add one borrowed from a friend.
+3. Each card shows her rating, from SS to C. A card loses value for every uncap it's missing, so a fully uncapped SR can beat an SSR that isn't. Cards made for the scenario, cards whose hints suit her, and Race Bonus in Trackblazer count for more.
+4. Simulated deck ignores the ratings and plays the same 40 careers with every deck instead. It always uses Grandmasters' training, and leaves out friend and group cards.
+
+The ratings come from Game8's [support card tier list](https://game8.co/games/Umamusume-Pretty-Derby/archives/536715) of 27 December 2026. That list is made for Grandmasters, so a card can be a little better or worse in an older scenario.
 
 ## Planning her races
 
@@ -140,6 +152,10 @@ It's the same simulator as the Skill builder. Each Uma runs her own race, so it 
 3. Click a turn to change it, then enter the list in the game as her race agenda.
 
 Independent Training gets up to 46 races and 6 in a row, and Playing it myself 14, with the summer camps kept free. The fans shown are for winning every race, with the debut, the three finals and about 10% extra for clear wins. A real run with a 120% Fan Bonus and 50 wins came within 2% of it. Lower Races at most if she starts losing.
+
+## Getting an aptitude to S
+
+In Compatibility, pick the Uma you're building, choose up to three aptitudes under Get her aptitudes to S, and press Find the best legacies. It tries your own Umas together with each other and with ones you can borrow, from your saved trainers and uma.moe, and shows each pair's chance of S in one career. The chances are estimates from rates players have measured, because the game doesn't show them.
 
 ## Finding a parent to borrow
 
@@ -217,4 +233,4 @@ My Uma Companion.exe is the whole program, and you can keep it anywhere. Your re
 ## Licence and thanks
 
 My Uma Companion is free software under the [GNU General Public License, version 3](LICENSE). You can use, share and change it, as long as what you share stays under the same licence and comes with its source.
-The race simulator is a rewrite of [uma-tools](https://github.com/alpha123/uma-tools) and uma-skill-tools by alpha123, which are under the same licence. Thank you to alpha123 and to [uma.moe](https://uma.moe).
+The race simulator is a rewrite of [uma-tools](https://github.com/alpha123/uma-tools) and uma-skill-tools by alpha123, which are under the same licence. Thank you to alpha123 and to [uma.moe](https://uma.moe). The Team Trials and support card ratings are from [Game8](https://game8.co/games/Umamusume-Pretty-Derby).
