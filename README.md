@@ -139,7 +139,7 @@ It's the same simulator as the Skill builder. Each Uma runs her own race, so it 
 ## Meta decks
 
 1. Open Decks, choose the Uma and the scenario, and press Find her deck. Distance is her best one unless you change it.
-2. Meta deck fills Game8's recommended line-up for that scenario and distance, such as 2 Speed, 2 Wit, one of any type and one Group, with the best cards you have marked in Cards. It can add one borrowed from a friend.
+2. Meta deck fills Game8's recommended line-up for that scenario and distance, such as 2 Speed, 2 Wit, one of any type and one Group, with the cards you have marked in Cards that score best on Game8's list and on how they train her. It plays 40 careers with each deck, with her own growth and starting stats, so two Umas can get different decks. It can add one borrowed from a friend, and it always brings the scenario's own friend or group card when there's one to be had.
 3. Each card shows her rating, from SS to C. A card loses value for every uncap it's missing, so a fully uncapped SR can beat an SSR that isn't. Cards made for the scenario, cards whose hints suit her, and Race Bonus in Trackblazer count for more.
 4. Simulated deck ignores the ratings and plays the same 40 careers with every deck instead. It always uses Grandmasters' training, and leaves out friend and group cards.
 
@@ -165,6 +165,8 @@ It needs the internet and your own free uma.moe key (see Looking up a trainer). 
 ## Text size and your own runners
 
 Text size is in Customise on the PC (or Ctrl and +, -, 0), and under the two round arrows on the phone. The phone's colours, background picture, timer style, runners, backups and Excel export are there too. A paired phone uses your PC's background picture until you choose one on the phone.
+For an exact colour, type its hex code (such as #1A5C38) under Colours in Customise, or under Look in Sync and settings on the phone. A very light main colour is made darker so the white words on it can be read.
+
 Customise > Timer > What runs round it takes your own pictures too, on the PC. They're copied in with your records, so the originals can move.
 
 ## Your phone
