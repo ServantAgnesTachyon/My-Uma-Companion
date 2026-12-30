@@ -1,6 +1,6 @@
 # My Uma Companion
 
-A free companion for Umamusume: Pretty Derby (Global) on Windows and Android. It reminds you when a run ends, keeps your records, and helps with cards, decks, parents, skills and carats.
+A free companion for Umamusume: Pretty Derby (Global) on Windows, Android and iPhone. It reminds you when a run ends, keeps your records, and helps with cards, decks, parents, skills and carats.
 It never plays for you: it doesn't click or change anything in the game, or read its memory. If you ask it to, it reads your finished Umas and your support cards from the picture of the game's window.
 
 **This is an unofficial fan project. It isn't made, endorsed or supported by Cygames.** Umamusume: Pretty Derby, its characters and its pictures belong to Cygames, Inc. Banner dates, trainer profiles and pictures come from [uma.moe](https://uma.moe), which is a separate fan site.
@@ -9,6 +9,7 @@ It never plays for you: it doesn't click or change anything in the game, or read
 
 - **PC (Windows 10 or 11):** download **My.Uma.Companion.exe** from the [newest release](https://github.com/ServantAgnesTachyon/My-Uma-Companion/releases/latest) and open it. There's nothing to install and no account. Windows may say it doesn't know the program, because it isn't signed by a registered company: choose More info, then Run anyway.
 - **Android 8 or newer:** download **My.Uma.Companion.apk** from the [newest release](https://github.com/ServantAgnesTachyon/My-Uma-Companion/releases/latest) and open it on the phone, or get it from the Phone tab of the PC program. Android asks you to allow installing it, because it isn't from the Play Store.
+- **iPhone:** open [https://servantagnestachyon.github.io/My-Uma-Companion/](https://servantagnestachyon.github.io/My-Uma-Companion/) in Safari, press Share, then Add to Home Screen. See [Your iPhone](#your-iphone) for what it can't do.
 
 After that it gets new versions by itself. The phone asks you to press Update.
 
@@ -191,6 +192,18 @@ If the PC can't find the phone, type the address shown under the code too. Windo
 If reminders come late on the phone, turn off battery saving for the app.
 
 The phone also has a home screen widget with the time left, your TP and today's fans. It's off until you turn it on under the two round arrows.
+
+## Your iPhone
+
+Apple only lets apps from its own store on an iPhone, so this one is a web app. You open https://servantagnestachyon.github.io/My-Uma-Companion/ once in Safari, press Share, then Add to Home Screen. From then on it opens from its own icon, full screen, and works without internet.
+It has the same tabs as the Android app. What's different:
+
+- It can't remind you while it's closed. It tells you when you open it, so set a timer in the Clock app too.
+- It can't scan the game or sync by itself. Under the settings button at the top right, Save a file and Open a file move records to and from the PC's Phone tab, or an Android phone.
+- Your records stay on that iPhone. Deleting the icon deletes them, so press Save a backup there now and then.
+- It gets newer versions by itself when it's opened with internet.
+
+If you opened it in Safari before adding the icon, the two keep separate records: use the one with the icon.
 
 ## Looking up a trainer
 
