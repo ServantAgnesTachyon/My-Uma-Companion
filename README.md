@@ -8,7 +8,7 @@ It never plays for you: it doesn't click or change anything in the game, or read
 ## Getting it
 
 - **PC (Windows 10 or 11):** download **My.Uma.Companion.exe** from the [newest release](https://github.com/ServantAgnesTachyon/My-Uma-Companion/releases/latest) and open it. There's nothing to install and no account. Windows may say it doesn't know the program, because it isn't signed by a registered company: choose More info, then Run anyway.
-- **Android 8 or newer:** download **My.Uma.Companion.apk** from the [newest release](https://github.com/ServantAgnesTachyon/My-Uma-Companion/releases/latest) and open it on the phone, or get it from the Phone tab of the PC program. Android asks you to allow installing it, because it isn't from the Play Store. There's no iPhone version.
+- **Android 8 or newer:** download **My.Uma.Companion.apk** from the [newest release](https://github.com/ServantAgnesTachyon/My-Uma-Companion/releases/latest) and open it on the phone, or get it from the Phone tab of the PC program. Android asks you to allow installing it, because it isn't from the Play Store.
 
 After that it gets new versions by itself. The phone asks you to press Update.
 
@@ -20,7 +20,7 @@ On the PC, the X keeps it timing by the clock in the corner while a run is going
 
 ## The tabs
 
-The PC program has seven groups down the side, with their tabs along the top: Timer, Records (History, Fans), Umas (Umas, Skills, Skill builder, Race Umas), Cards (Cards, Decks), Plan (Planner, Events, Race agenda), Family (Compatibility, Trainers) and Phone. The phone has the same in five groups along the bottom.
+The PC program has seven groups down the side, with their tabs along the top: Timer, Records (History, Fans), Umas (Umas, Next Uma, Skills, Skill builder, Race Umas), Cards (Cards, Decks), Plan (Planner, Events, Race agenda), Family (Compatibility, Trainers) and Phone. The phone has the same in five groups along the bottom.
 
 | Tab | What it's for |
 |---|---|
@@ -28,7 +28,7 @@ The PC program has seven groups down the side, with their tabs along the top: Ti
 | History | Your autoruns in one list and the builds you played in another, with the Umas they made: stats, score, aptitudes, skills and sparks, and two next to each other. Click a date, Uma, deck, fan count or note to change it |
 | Fans | Daily and monthly fans, where the month is heading, and what more runs would earn. It can also follow your fans and your club's by itself |
 | Umas | Every outfit with its picture, aptitudes, growth, starting stats, skills and next banners. Mark the ones you have |
-| Cards | Every support card at any uncap. Mark yours, search, and compare side by side |
+| Next Uma | Pick who to train next and the race she's for, and get her deck, the stats and skills to aim for, her parents and her races on one page | Mark yours, search, and compare side by side |
 | Decks | Finds the best deck for an Uma from the cards you have, plus one borrowed: the meta deck for the scenario you choose, or the one the simulator likes best. Build your own too, with each card at its own uncap, and compare two side by side |
 | Skills | Search every skill by name or effect, sort them by type, and see how strong each looks and which cards and Umas give it |
 | Skill builder | Pick a run or an Uma, type her skill points and stats, and see how many lengths each skill adds in the race you choose, and the best set for her points. Scan her skills fills in what the game offers her and at which hint level. On the phone it's called Builder |
@@ -136,12 +136,21 @@ The ratings come from Game8's [Team Trials tier list](https://game8.co/games/Uma
 
 It's the same simulator as the Skill builder. Each Uma runs her own race, so it doesn't show them blocking each other, or how a full field plays out.
 
-## Meta decks
+## Planning your next Uma
+
+1. Open Next Uma, pick who you want to train, and choose the race she's for, or press Use the next Champions Meeting. Without a race, it plans for the distance she's best at. Plan her training, on any Uma's page in Umas, opens it too.
+2. Her deck comes from the cards you have, with one borrowed if you like.
+3. Stats to aim for shows what she needs beside what she'll likely end with, and which ones that deck leaves her short on. Pick any rank under it, such as UG, to see how far off she'd be and what would get her there.
+4. Skills to look for races her own skills and the hints the deck can give on that racecourse, and lists the ones worth the most lengths with who gives them.
+5. Her parents are the two who suit her best of the Umas you have, and Her races are the ones with the most fans that keep the summer camps free. Buttons put them in Compatibility and Race agenda.
+
+The likely stats are the average of 40 careers the app plays with that deck. Luck, events and how you play all move them, so take them as a guide.
+
 
 1. Open Decks, choose the Uma and the scenario, and press Find her deck. Distance is her best one unless you change it.
-2. Meta deck fills Game8's recommended line-up for that scenario and distance, such as 2 Speed, 2 Wit, one of any type and one Group, with the cards you have marked in Cards that score best on Game8's list and on how they train her. It plays 40 careers with each deck, with her own growth and starting stats, so two Umas can get different decks. It can add one borrowed from a friend, and it always brings the scenario's own friend or group card when there's one to be had.
+2. Meta deck fills Game8's recommended line-up for that scenario and distance, such as 2 Speed, 2 Wit, one of any type and one Group, with the cards you have marked in Cards that score best on Game8's list and on how they train her. It plays 40 careers with each deck in that scenario, with her own growth and starting stats, so two Umas can get different decks. It can add one borrowed from a friend, and it always brings the scenario's own friend or group card when there's one to be had.
 3. Each card shows her rating, from SS to C. A card loses value for every uncap it's missing, so a fully uncapped SR can beat an SSR that isn't. Cards made for the scenario, cards whose hints suit her, and Race Bonus in Trackblazer count for more.
-4. Simulated deck ignores the ratings and plays the same 40 careers with every deck instead. It always uses Grandmasters' training, and leaves out friend and group cards.
+4. Simulated deck ignores the ratings and plays the same 40 careers with every deck instead, friend and group cards too.
 
 The ratings come from Game8's [support card tier list](https://game8.co/games/Umamusume-Pretty-Derby/archives/536715) of 27 December 2026. That list is made for Grandmasters, so a card can be a little better or worse in an older scenario.
 
