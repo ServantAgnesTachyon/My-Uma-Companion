@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<title>My Uma Companion</title>
+<meta name="description" content="A free, unofficial companion for Umamusume: Pretty Derby. Your records stay on your iPhone.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Uma Companion">
+<meta name="format-detection" content="telephone=no, date=no, address=no, email=no">
+<meta name="theme-color" content="#1f6b43">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="preload" as="script" href="app.js?v=1d5f321e6f4e">
+<style>
+html, body { position: fixed; inset: 0; margin: 0; overflow: hidden; overscroll-behavior: none; background: #1f5c3c; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+#stage { position: fixed; inset: 0; overflow: hidden; touch-action: pan-x pan-y; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; -webkit-font-smoothing: antialiased; font-kerning: normal; }
+#edges { position: fixed; visibility: hidden; padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+#wait { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; padding: 0 32px; color: #fff; font: 16px/1.4 -apple-system, system-ui, 'Segoe UI', sans-serif; text-align: center; }
+#wait button { font: inherit; font-weight: 600; padding: 11px 20px; border: 0; border-radius: 10px; background: #ffb3d1; color: #3a1022; }
+.v { pointer-events: auto; position: absolute; left: 0; top: 0; box-sizing: border-box; outline: 0; }
+.v:focus-visible, .bar:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.thru { pointer-events: none; }
+.down, .side, .v[role] { pointer-events: auto; }
+.t { position: absolute; white-space: pre; pointer-events: none; }
+.t.dots { overflow: hidden; text-overflow: ellipsis; }
+.t.snip { overflow: hidden; }
+.box { position: absolute; inset: 0; width: 100%; height: 100%; box-sizing: border-box; margin: 0; border: 0; border-radius: inherit; outline: 0; background: none; color: inherit; resize: none; -webkit-appearance: none; appearance: none; -webkit-user-select: text; user-select: text; }
+.box::placeholder { color: var(--hint); opacity: 1; }
+.box:disabled { opacity: .5; }
+.unseen { opacity: 0; }
+.down { overflow: hidden auto; overscroll-behavior: contain; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.side { overflow: auto hidden; overscroll-behavior: contain; scrollbar-width: none; }
+.down::-webkit-scrollbar, .side::-webkit-scrollbar { display: none; }
+.rip:active::after { content: ''; position: absolute; inset: 0; border-radius: var(--rip-round); background: var(--rip); pointer-events: none; }
+.off { opacity: .45; }
+.pic { background-position: center; background-repeat: no-repeat; }
+.bar { position: absolute; margin: 0; background: none; -webkit-appearance: none; appearance: none; touch-action: pan-y; }
+.bar::-webkit-slider-runnable-track { height: 4px; border-radius: 2px; margin: 0 10px; background: linear-gradient(to right, var(--fill) var(--at), rgba(128,128,128,.35) var(--at)); }
+.bar::-webkit-slider-thumb { -webkit-appearance: none; width: 22px; height: 22px; margin-top: -9px; border-radius: 50%; background: var(--thumb); }
+@media (prefers-reduced-motion: reduce) { .v { transition: none !important; } }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<div id="edges"></div>
+<div id="wait" role="status"><svg width="96" height="96" viewBox="0 0 24 24" fill="none" stroke="#ffb3d1" stroke-width="4.2" stroke-linecap="round" aria-hidden="true"><path d="M7.6,19 C3.6,11 5.4,5 12,5 C18.6,5 20.4,11 16.4,19"/></svg><div id="said">Getting ready&hellip;</div></div>
+<script>
+'use strict';
+var umaVersion = '3.1', umaFiles = [], umaPack = null, umaKeeps = false, umaTrouble = null;
+(function () {
+  // ---------- the app's files, kept in the browser's own storage ----------
+  var db = null, queue = [], busy = false;
+  function connect() {
+    return new Promise(function (ok, no) {
+      if (!window.indexedDB) { no(); return; }
+      var ask = indexedDB.open('my-uma-companion', 1);
+      ask.onupgradeneeded = function () { ask.result.createObjectStore('files'); };
+      ask.onsuccess = function () { db = ask.result; db.onversionchange = function () { db.close(); }; ok(); };
+      ask.onerror = ask.onblocked = function () { no(ask.error); };
+    });
+  }
+  function read() {
+    return new Promise(function (ok, no) {
+      var made = [], ask = db.transaction('files').objectStore('files').openCursor();
+      ask.onsuccess = function () { var at = ask.result; if (!at) { ok(made); return; } made.push([at.key, at.value]); at.continue(); };
+      ask.onerror = function () { no(ask.error); };
+    });
+  }
+  // an iPhone can drop the connection while the app rests, so a failed save connects again and has another go
+  function pump(again) {
+    if (busy || !queue.length) return;
+    busy = true; var many = queue.length;
+    function fail() { busy = false; if (again) { if (umaTrouble) umaTrouble(); } else connect().then(function () { pump(true); }, function () { if (umaTrouble) umaTrouble(); }); }
+    try {
+      var all = db.transaction('files', 'readwrite'), store = all.objectStore('files');
+      queue.forEach(function (each) { if (each[1]) store.put(each[1], each[0]); else store.delete(each[0]); });
+      all.oncomplete = function () { busy = false; queue.splice(0, many); pump(); };
+      all.onabort = fail;
+    } catch (e) { fail(); }
+  }
+  window.umaSave = function (all) { queue = queue.concat(all); pump(); };
+
+  // ---------- newer versions ----------
+  // sw.js keeps a newer one as soon as it's there, and what's open already has all it needs, so it's used from the next time the app opens
+  var told = null, newer = false, home = null;
+  window.umaNewer = function (act) { told = act; if (newer) act(); };
+  window.umaLook = function () { if (home) home.update().catch(function () { }); };
+  window.umaRestart = function () { location.reload(); };
+  function register() {
+    if (!navigator.serviceWorker) return;
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then(function (it) {
+      home = it;
+      it.addEventListener('updatefound', function () { var one = it.installing, first = !it.active; one.addEventListener('statechange', function () { if (one.state === 'activated' && !first) { newer = true; if (told) told(); } }); });
+    }).catch(function (e) { console.error('It can\'t work without internet here: ' + e.message); });
+  }
+  // ---------- starting ----------
+  function wrong(words) { var at = document.getElementById('said'); at.textContent = words; var go = document.createElement('button'); go.textContent = 'Try again'; go.onclick = function () { location.reload(); }; at.parentNode.appendChild(go); }
+  window.umaReady = function (ok) { if (ok) { document.getElementById('wait').remove(); if (navigator.storage && navigator.storage.persist) navigator.storage.persist(); register(); } else wrong('It couldn\'t start. Your records are still here. Try again, and if it keeps happening, tell whoever sent you the app.'); };
+  function code() { return new Promise(function (ok, no) { var one = document.createElement('script'); one.src = 'app.js?v=1d5f321e6f4e'; one.onload = ok; one.onerror = no; document.head.appendChild(one); }); }
+  function pack() {
+    return fetch('assets.pack?v=56288a5f231f').then(function (got) { if (!got.ok) throw new Error('No files'); return got.arrayBuffer(); }).then(function (all) {
+      var long = new DataView(all).getUint32(0, true), index = JSON.parse(new TextDecoder().decode(new Uint8Array(all, 4, long))), body = all.slice(4 + long); umaPack = { index: index, bytes: body };
+    });
+  }
+  Promise.all([connect().then(read).then(function (all) { umaFiles = all; umaKeeps = true; }, function () { }), pack(), code()]).then(function () { main([]); }, function () { wrong('It couldn\'t be loaded. The first time, it needs the internet.'); });
+})();
+</script>
+</body>
+</html>
