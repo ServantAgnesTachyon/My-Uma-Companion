@@ -1,5 +1,5 @@
 // Keeps the whole app on the iPhone, so it opens without internet. build.ps1 fills in the list, and a new list is a new version.
-const NAME = 'uma-6c0e34e90600', FILES = ['./', 'app.js?v=7395abeda571', 'assets.pack?v=56288a5f231f', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
+const NAME = 'uma-49d83b869a8d', FILES = ['./', 'app.js?v=547f5f7e35a9', 'assets.pack?v=56288a5f231f', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', event => event.waitUntil((async () => {
   const mine = await caches.open(NAME);

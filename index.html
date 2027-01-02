@@ -14,7 +14,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" type="image/png" href="icon-192.png">
-<link rel="preload" as="script" href="app.js?v=7395abeda571">
+<link rel="preload" as="script" href="app.js?v=547f5f7e35a9">
 <style>
 html, body { position: fixed; inset: 0; margin: 0; overflow: hidden; overscroll-behavior: none; background: #1f5c3c; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 #stage { position: fixed; inset: 0; overflow: hidden; touch-action: pan-x pan-y; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; -webkit-font-smoothing: antialiased; font-kerning: normal; }
@@ -50,7 +50,7 @@ html, body { position: fixed; inset: 0; margin: 0; overflow: hidden; overscroll-
 <div id="wait" role="status"><svg width="96" height="96" viewBox="0 0 24 24" fill="none" stroke="#ffb3d1" stroke-width="4.2" stroke-linecap="round" aria-hidden="true"><path d="M7.6,19 C3.6,11 5.4,5 12,5 C18.6,5 20.4,11 16.4,19"/></svg><div id="said">Getting ready&hellip;</div></div>
 <script>
 'use strict';
-var umaVersion = '3.3', umaFiles = [], umaPack = null, umaKeeps = false, umaTrouble = null;
+var umaVersion = '3.4', umaFiles = [], umaPack = null, umaKeeps = false, umaTrouble = null;
 (function () {
   // ---------- the app's files, kept in the browser's own storage ----------
   var db = null, queue = [], busy = false;
@@ -100,7 +100,7 @@ var umaVersion = '3.3', umaFiles = [], umaPack = null, umaKeeps = false, umaTrou
   // ---------- starting ----------
   function wrong(words) { var at = document.getElementById('said'); at.textContent = words; var go = document.createElement('button'); go.textContent = 'Try again'; go.onclick = function () { location.reload(); }; at.parentNode.appendChild(go); }
   window.umaReady = function (ok) { if (ok) { document.getElementById('wait').remove(); if (navigator.storage && navigator.storage.persist) navigator.storage.persist(); register(); } else wrong('It couldn\'t start. Your records are still here. Try again, and if it keeps happening, tell whoever sent you the app.'); };
-  function code() { return new Promise(function (ok, no) { var one = document.createElement('script'); one.src = 'app.js?v=7395abeda571'; one.onload = ok; one.onerror = no; document.head.appendChild(one); }); }
+  function code() { return new Promise(function (ok, no) { var one = document.createElement('script'); one.src = 'app.js?v=547f5f7e35a9'; one.onload = ok; one.onerror = no; document.head.appendChild(one); }); }
   function pack() {
     return fetch('assets.pack?v=56288a5f231f').then(function (got) { if (!got.ok) throw new Error('No files'); return got.arrayBuffer(); }).then(function (all) {
       var long = new DataView(all).getUint32(0, true), index = JSON.parse(new TextDecoder().decode(new Uint8Array(all, 4, long))), body = all.slice(4 + long); umaPack = { index: index, bytes: body };
