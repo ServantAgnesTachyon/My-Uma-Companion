@@ -35,7 +35,7 @@ The PC program has seven groups down the side, with their tabs along the top: Ti
 | Skill builder | Pick a run or an Uma, type her skill points and stats, and see how many lengths each skill adds in the race you choose, and the best set for her points. Scan her skills fills in what the game offers her and at which hint level. On the phone it's called Builder |
 | Race Umas | Race any finished Umas you pick against each other hundreds of times, up to 18 together, at one racecourse or every distance. Or set your team against a friend's, or against another team of your own, in Team Trials and see how each race ends. Plan a team picks your Team Trials team by racing the Umas you've trained, and says who to train next. Flaw Finder, on each Uma, says what holds her back. On the phone it's called Race |
 | Compatibility | Pick the Uma you want to build and see the best parents and grandparents for her, and whose Uma each parent is. Set the sparks you want, and find trainers on uma.moe who have them. Or choose aptitudes to get to S, and see which two legacies give the best chance |
-| Trainers | Your profile and your friends': the Uma they show, everyone they've trained if they share that, and their support card |
+| Trainers | Your profile and your friends': the Uma they show, everyone they've trained if they share that, and their support card. Find a card to borrow lists trainers who lend the card you want, and what to use if nobody does |
 | Race agenda | Which races to run for the most fans, for Independent Training or a career you play yourself |
 | Planner | Your carats on any day you pick, before and after your pulls, and a pull plan for the banners you want |
 | Events | Banners, story events and Champions Meetings, with reminders |
@@ -166,6 +166,12 @@ Independent Training gets up to 46 races and 6 in a row, and Playing it myself 1
 ## Getting an aptitude to S
 
 In Compatibility, pick the Uma you're building, choose up to three aptitudes under Get her aptitudes to S, and press Find the best legacies. It tries your own Umas together with each other and with ones you can borrow, from your saved trainers and uma.moe, and shows each pair's chance of S in one career. The chances are estimates from rates players have measured, because the game doesn't show them.
+
+## Finding a card to borrow
+
+In Trainers, press Find a card to borrow, pick the card and how far it should be uncapped, and press Find trainers. It lists the trainers on uma.moe who lend it and have room for a follower, the ones seen last first. Copy an ID and paste it in the game under Follow. Searching needs a free uma.moe key.
+
+Under that are other cards that do the same job: for fans by their Fan Bonus, or for training by Friendship Bonus and Training Effectiveness added up, among cards of the same type. When nobody lends the card you picked, it checks which of those are being lent. The best one you already own is shown too.
 
 ## Finding a parent to borrow
 
